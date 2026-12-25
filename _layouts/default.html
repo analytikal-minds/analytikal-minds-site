@@ -12,5 +12,8 @@
 <main>
 {{ content }}
 </main>
+<div class="cookie-link"><button type="button" id="consent-open">Cookie settings</button></div>
+<div id="consent" role="region" aria-label="Cookie consent" hidden><p>We use Google Analytics cookies to count visits. They load only if you accept.</p><button type="button" id="consent-yes">Accept</button><button type="button" id="consent-no">Decline</button></div>
+<script src="{{ '/assets/js/consent.js' | relative_url }}"></script>
 </body>
 </html>
