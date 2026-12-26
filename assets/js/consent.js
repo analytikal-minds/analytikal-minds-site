@@ -33,7 +33,7 @@
   }
 
   document.getElementById('consent-yes').onclick = function () {
-    save('yes'); banner.hidden = true; load();
+    save('yes'); banner.hidden = true; window['ga-disable-' + ID] = false; load();
   };
   document.getElementById('consent-no').onclick = function () {
     var wasLoaded = !!document.getElementById('ga');
